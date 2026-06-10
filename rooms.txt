@@ -1,0 +1,5 @@
+101,Standard,1500,true
+102,Standard,1500,true
+201,Deluxe,2500,true
+202,Deluxe,2500,true
+301,Suite,4000,true
